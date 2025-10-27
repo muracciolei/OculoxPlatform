@@ -3,6 +3,31 @@
 **Advanced Eye Tracking & Analysis Suite**  
 *Developed by Ivan Muracciole for Oculox, Oct. 2025*
 
+[![Latest Release](https://img.shields.io/github/v/release/muracciolei/OculoxPlatform?style=for-the-badge&logo=github&color=blue)](https://github.com/muracciolei/OculoxPlatform/releases/latest)
+[![Download](https://img.shields.io/github/downloads/muracciolei/OculoxPlatform/total?style=for-the-badge&logo=download&color=green)](https://github.com/muracciolei/OculoxPlatform/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue?style=for-the-badge&logo=windows)](https://github.com/muracciolei/OculoxPlatform)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+
+## 🚀 Quick Download
+
+**Ready to use? Download the latest release:**
+
+[![Download Latest Release](https://img.shields.io/badge/Download-v1.0.0%20Windows-success?style=for-the-badge&logo=download)](https://github.com/muracciolei/OculoxPlatform/releases/download/v1.0.0/OculoxPlatform-v1.0.0-Windows.zip)
+
+*No installation required! Extract and run `OculoxPlatform.exe`*
+
+## 📥 Installation
+
+### Option 1: Download Release (Recommended)
+1. **Download**: [Latest Release v1.0.0](https://github.com/muracciolei/OculoxPlatform/releases/download/v1.0.0/OculoxPlatform-v1.0.0-Windows.zip)
+2. **Extract**: Unzip to any location
+3. **Run**: Double-click `OculoxPlatform.exe`
+
+*✅ All dependencies included - no additional installation required!*
+
+### Option 2: Build from Source
+See [Building from Source](#building-from-source) section below.
+
 ## Overview
 
 Oculox Platform is a unified launcher that provides access to two comprehensive eye tracking applications:
